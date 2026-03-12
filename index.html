@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richie Browser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="browser-container">
+        <header class="toolbar">
+            <div class="logo">Richie</div>
+            <div class="nav-controls">
+                <button id="backBtn" title="Back">⟵</button>
+                <button id="refreshBtn" title="Reload">↻</button>
+            </div>
+            <input type="text" id="urlInput" placeholder="Enter URL or search Google...">
+            <button id="goBtn">Go</button>
+            <button id="addBookmarkBtn" title="Add Bookmark">★</button>
+        </header>
+
+        <div class="main-layout">
+            <aside class="sidebar">
+                <h3>Bookmarks</h3>
+                <ul id="bookmarkList">
+                    <li onclick="loadUrl('https://www.wikipedia.org')">Wikipedia</li>
+                    <li onclick="loadUrl('https://www.openstreetmap.org')">OpenStreetMap</li>
+                </ul>
+            </aside>
+
+            <main class="viewport">
+                <iframe id="browserFrame" src="https://www.wikipedia.org" frameborder="0"></iframe>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
